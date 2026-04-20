@@ -1,0 +1,21 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite it as below."
+type: software
+title: "Spectral PDE Lab"
+abstract: "Browser-native spectral solvers for classical PDE archetypes with live neural approximator baselines and PINN failure diagnostics."
+authors:
+  - family-names: Sneiderman
+    given-names: Robby
+    orcid: ""
+repository-code: "https://github.com/Robby955/spectral-pde-lab"
+url: "https://theorempath.com/topics/physics-informed-neural-networks"
+license: MIT
+version: "0.1.0"
+date-released: "2026-04-19"
+keywords:
+  - pde
+  - fourier-transform
+  - spectral-methods
+  - physics-informed-neural-networks
+  - scientific-computing
+  - typescript
